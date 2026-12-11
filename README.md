@@ -172,18 +172,6 @@ Working on embedded firmware and validation for spacecraft payload systems.
       height="30"
       width="40"
     />
-  </a>
-
-  <a href="https://instagram.com/nijxuuuu_" target="_blank">
-    <img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-      alt="Instagram"
-      height="30"
-      width="40"
-    />
-  </a>
-
 </p>
 
 ## 📊 GitHub Statistics
