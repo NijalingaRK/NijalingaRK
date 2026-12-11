@@ -22,7 +22,7 @@ Embedded Firmware Engineer passionate about building reliable, efficient, and ro
 * 🐧 Working with **Embedded Linux and ARM-based embedded platforms**
 * 🧠 Currently strengthening my knowledge of **RTOS, Embedded Linux, ARM architecture, device drivers, and advanced Embedded C**
 * 🛠️ Interested in **low-level programming, hardware-software integration, debugging, and real-time systems**
-* 💬 Ask me about **Embedded Firmware, C, ARM, FreeRTOS, Linux, and communication protocols**
+* 💬 Ask me about **Embedded Firmware, C, ARM, ZephyrRTOS, Linux, and communication protocols**
 * 📫 Reach me at **[nijalingar@gmail.com](mailto:nijalingar@gmail.com)**
 
 ## 🛠️ Embedded Firmware Skills
